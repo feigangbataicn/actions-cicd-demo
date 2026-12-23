@@ -3,7 +3,7 @@ import { formatGreeting } from "./greet.js";
 
 mkdirSync("dist", { recursive: true });
 
-const message = formatGreeting("GitHub Actions");
+const message = formatGreeting("GitHub Actions v2");
 const builtAt = new Date().toISOString();
 
 const html = `<!doctype html>
