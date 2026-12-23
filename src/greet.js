@@ -3,5 +3,5 @@ export function formatGreeting(name) {
   if (!clean) {
     throw new Error("Name cannot be empty");
   }
-  return `你好，${clean}！出错啦。`;
+  return `你好，${clean}！CI/CD 自动部署已生效。`;
 }
